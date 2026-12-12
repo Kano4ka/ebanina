@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["  P"," S ","S  "],
+ "key":{"P":{"item":"minecraft:ender_pearl"},"S":{"item":"minecraft:stick"}},
+ "result":{"item":"ebanina:swap_wand"}}

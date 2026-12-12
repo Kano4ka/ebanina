@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["SSS","SPS","SSS"],
+ "key":{"S":{"item":"minecraft:slime_ball"},"P":{"item":"minecraft:piston"}},
+ "result":{"item":"ebanina:trampoline","count":2}}

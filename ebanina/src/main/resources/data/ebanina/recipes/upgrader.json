@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["III","DAD","BBB"],
+ "key":{"I":{"item":"minecraft:iron_ingot"},"D":{"item":"minecraft:diamond"},"A":{"item":"minecraft:anvil"},"B":{"item":"minecraft:iron_block"}},
+ "result":{"item":"ebanina:upgrader"}}

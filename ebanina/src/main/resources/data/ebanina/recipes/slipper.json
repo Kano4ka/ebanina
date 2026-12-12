@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["LL","LS"],
+ "key":{"L":{"item":"minecraft:leather"},"S":{"item":"minecraft:stick"}},
+ "result":{"item":"ebanina:slipper"}}
