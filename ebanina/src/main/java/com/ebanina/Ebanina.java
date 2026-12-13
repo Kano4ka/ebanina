@@ -1,14 +1,13 @@
 package com.ebanina;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
-import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
-import net.minecraft.block.Material;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -38,11 +37,11 @@ public class Ebanina implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		UPGRADER = regBlock("upgrader", new UpgraderBlock(
-				AbstractBlock.Settings.of(Material.METAL).strength(3.5f).sounds(BlockSoundGroup.ANVIL)));
+				FabricBlockSettings.create().strength(3.5f).sounds(BlockSoundGroup.ANVIL)));
 		CUSHION = regBlock("cushion", new CushionBlock(
-				AbstractBlock.Settings.of(Material.WOOL).strength(0.4f).sounds(BlockSoundGroup.WOOL).nonOpaque()));
+				FabricBlockSettings.create().strength(0.4f).sounds(BlockSoundGroup.WOOL).nonOpaque()));
 		TRAMPOLINE = regBlock("trampoline", new TrampolineBlock(
-				AbstractBlock.Settings.of(Material.WOOL).strength(0.5f).sounds(BlockSoundGroup.SLIME)));
+				FabricBlockSettings.create().strength(0.5f).sounds(BlockSoundGroup.SLIME)));
 
 		SWAP_WAND = regItem("swap_wand", new SwapWandItem(new Item.Settings().maxCount(1).rarity(Rarity.EPIC)));
 		BEER = regItem("beer", new BeerItem(new Item.Settings().maxCount(16).food(
